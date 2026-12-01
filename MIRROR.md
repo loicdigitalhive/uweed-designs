@@ -7,9 +7,9 @@ The design system there is the master. This copy exists so that other tools and 
 Never edit files here: a change made here is overwritten by the next copy. Change the design system,
 and the copy follows.
 
-Copied from version `1795798234-a7cf` on 2026-11-28. Last recorded change in the system: 2026-11-27T16:52:00Z (Loic). 27 Nov 2026: every section heading carries a section label above it (dark-pink capitals, the IconList/NewsletterBlock label style), left-aligned with the heading; the hero pre-title is medium-pink; a third uppercase exception for section labels; labels never contain the brand name; only the IconList cards band above the footer is centred.
+Copied from version `1796065185-9523` on 2026-12-01. Last recorded change in the system: 2026-11-30T18:59:41Z (Loic). 30 Nov 2026: dark, medium and light orange and brown horizontal logo SVGs copied into the Logos kit from the brand's Drive source folder (01 SVG — Approved), so every vertical has all three shades for the blog featured image logo rule; the Logo page gains a 'Blog featured image colourways' section with the nine new files; the Logo component stays limited to the eight interface colourways, on purpose; kit notes, README Logo and Imagery guide updated.
 
-Version tag: [`ds-2026-11-28`](https://github.com/loicdigitalhive/uweed-designs/releases/tag/ds-2026-11-28). Every copy is tagged `ds-<date>`; [all versions](https://github.com/loicdigitalhive/uweed-designs/tags).
+Version tag: [`ds-2026-12-01`](https://github.com/loicdigitalhive/uweed-designs/releases/tag/ds-2026-12-01). Every copy is tagged `ds-<date>`; [all versions](https://github.com/loicdigitalhive/uweed-designs/tags).
 
 ## What is where
 

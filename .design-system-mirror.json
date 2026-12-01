@@ -1,18 +1,18 @@
 {
   "source": "https://claude.ai/artifact/BvqAVXAFx2W5hexCz9ETxw",
-  "source_version": "1795798234-a7cf",
+  "source_version": "1796065185-9523",
   "last_change": {
     "by": "Loic",
-    "at": "2026-11-27T16:52:00Z",
-    "via": "Claude (claude.ai)",
-    "note": "27 Nov 2026: every section heading carries a section label above it (dark-pink capitals, the IconList/NewsletterBlock label style), left-aligned with the heading; the hero pre-title is medium-pink; a third uppercase exception for section labels; labels never contain the brand name; only the IconList cards band above the footer is centred."
+    "at": "2026-11-30T18:59:41Z",
+    "via": "Claude (Cowork)",
+    "note": "30 Nov 2026: dark, medium and light orange and brown horizontal logo SVGs copied into the Logos kit from the brand's Drive source folder (01 SVG — Approved), so every vertical has all three shades for the blog featured image logo rule; the Logo page gains a 'Blog featured image colourways' section with the nine new files; the Logo component stays limited to the eight interface colourways, on purpose; kit notes, README Logo and Imagery guide updated."
   },
-  "mirrored_at": "2026-11-28",
+  "mirrored_at": "2026-12-01",
   "files": 282,
   "assets": {
     "Icons": 54,
     "Imagery": 7,
-    "Imagery examples": 29,
-    "Logos": 40
+    "Imagery examples": 30,
+    "Logos": 49
   }
 }

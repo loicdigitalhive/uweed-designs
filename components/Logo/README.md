@@ -11,6 +11,8 @@ Pick the file; never build the logo. In React, `Logo` renders the same artwork i
 
 `color` takes one of the eight colourways and nothing else, and `width` cannot go below the kit's minimum. There is no way to pass a hex or to restyle it from CSS, on purpose.
 
+The kit also holds horizontal logo files in medium green, medium blue, medium pink and in the dark, medium and light shades of orange and brown (added 30 November 2026). They are files only, for blog featured images, where the logo is placed on the finished picture in post-production (*Imagery guide*, *Blog featured image logo*). `Logo` does not offer them, on purpose: vertical colours have no job in the interface (README, *Vertical colours*).
+
 | Need | File |
 |---|---|
 | Default: website header, email header, document | `uweed_logo_horizontal_dark-blue.svg` |

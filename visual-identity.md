@@ -45,7 +45,7 @@ The logo is always the authentic asset (README, *Logo*), never redrawn, retyped 
 | Placement | Logo or mark in the picture | Text in the picture |
 | --- | --- | --- |
 | Homepage banner | None | None: the page adds the title, subtitle and buttons (README, *Hero banner pictures*) |
-| Blog featured image | Horizontal logo, top right | A short title naming the entities the article covers, on white torn paper, bottom left |
+| Blog featured image | Full horizontal logo SVG, bottom right, added in post-production in the shade of the article's vertical family that contrasts best with the image (*Imagery guide*, *Blog featured image logo*) | A short title naming the entities the article covers, set directly on the image at the lower left: a Poppins ExtraBold main line with optional supporting rows above and below, in the dark token of the article's vertical (*Imagery guide*, *Blog featured image title*) |
 | City featured image | Small white logo, bottom right | "CBD in" (French: "CBD à") above the city name |
 | Explanatory graphic | smile-u mark, bottom right | Title and labels |
 | Category image | smile-u on the packaging | The category name on the packaging; the heading stays in the interface |

@@ -83,7 +83,7 @@ The shared identity is premium photography, tactile brand-colour paper and detai
 
 | Visual family | Current scope |
 | --- | --- |
-| Effects blog header | 6–7 paper pieces; normally 2 contextual photos and 1 engraving. Two named head-topic exceptions. |
+| Effects blog header | 4–5 paper pieces; normally 2 contextual photos and 1 engraving. Two named head-topic exceptions. |
 | Other blog headers | Shared collage identity; subject, scene or comparison composition chosen for the topic. |
 | City header | Recognisable city photography transitions continuously into fine green engraving of the same scene; large integrated city name and a small white logo at the bottom right. |
 | Campaign email | Shared materials and signature; message comes from the approved campaign brief. |
@@ -96,9 +96,9 @@ Use supplied original uWeed artwork. The horizontal logo contains the distinctiv
 
 ### Fixed logo geometry
 
-For header and campaign signatures other than the city-specific exception, measure visible logo artwork rather than transparent padding. At 1800 px canvas width, the horizontal logo is 427 px wide, with a 39 px top inset and 50 px right inset; scale these measurements with canvas width. City images use the later, smaller white bottom-right logo direction in City imagery. Inline explanatory illustrations use the supplied small smile-u favicon at bottom-right, not the horizontal wordmark or this header-logo geometry.
+For campaign signatures, measure visible logo artwork rather than transparent padding. At 1800 px canvas width, the horizontal logo is 427 px wide, with a 39 px top inset and 50 px right inset; scale these measurements with canvas width. Blog featured images use the bottom-right overlay in *Blog featured image logo*. City images use the later, smaller white bottom-right logo direction in City imagery. Inline explanatory illustrations use the supplied small smile-u favicon at bottom-right, not the horizontal wordmark or this header-logo geometry.
 
-Reserve the top-right logo area before laying out the content. Adjust paper or drawings around the logo, never its size or anchor. In collages, use a small integrated torn-paper area with clear space; avoid a large empty colour surface, separate badge, capsule or corner tab. The logo paper counts within the effects piece total.
+In campaign banners, reserve the top-right logo area before laying out the content. Adjust paper or drawings around the logo, never its size or anchor. In collages, use a small integrated torn-paper area with clear space; avoid a large empty colour surface, separate badge, capsule or corner tab. Blog featured images have no logo paper.
 
 ### Palette
 
@@ -141,16 +141,15 @@ When people appear in an effects photograph, the engraving must not also contain
 
 ## Effects collage structure
 
-Use 6–7 physical collage pieces in total. Count the title paper and logo paper within the total. Count paper pieces, not the number of objects drawn on a single paper.
+Use 4–5 physical collage pieces in total. The title and the logo are set directly on the image and are not pieces (*Blog featured image title*, *Blog featured image logo*). Count paper pieces, not the number of objects drawn on a single paper.
 
 | Piece | Count | Purpose |
 | --- | --- | --- |
 | Contextual photographs | 2 | One dominant scene and one supporting scene. |
 | Engraving paper | 1 | One coherent drawing area, targeting about 20% of the whole image. |
-| Article title paper | 1 | White torn-paper label, bottom-left. |
-| Brand-colour papers | 2–3 | Plain strips or broader shapes, including the small integrated logo area. |
+| Brand-colour papers | 1–2 | Plain strips or broader shapes. |
 
-The 20% engraving area is a composition guide, not a precise measured ratio of Sport S3. No additional fixed photo-area ratios were agreed. The dominant photo may alternate left or right. Keep the title bottom-left and the authentic logo at its fixed top-right anchor.
+The 20% engraving area is a composition guide, not a precise measured ratio of Sport S3. No additional fixed photo-area ratios were agreed. The dominant photo may alternate left or right. Keep the title at its fixed position (*Blog featured image title*) and the logo at its fixed bottom-right position (*Blog featured image logo*).
 
 ### Two complete photographic pieces
 
@@ -163,25 +162,51 @@ The 20% engraving area is a composition guide, not a precise measured ratio of S
 
 The photos may touch naturally along a short part of their boundaries, up to 50% of either adjoining photographic side. This is a boundary-length limit, not a photo-area ratio. A join around one third of the side is a practical target, not an additional mandatory rule.
 
-Do not insert a continuous narrow coloured separator strip, spine or gutter between every pair of photos. Stagger the torn shapes naturally. Existing broad engraving-paper corners and title or base papers can interrupt the contact at its ends. Maintain the 6–7 total rather than adding a divider.
+Do not insert a continuous narrow coloured separator strip, spine or gutter between every pair of photos. Stagger the torn shapes naturally. Existing broad engraving-paper corners and base papers can interrupt the contact at its ends. Maintain the 4–5 total rather than adding a divider.
 
 Use clearly visible, natural torn-paper marks between pieces. Effects photos are complete photographic paper crops with torn boundaries. The older generic ban on photo panels and preference for clean subject cutouts does not govern this later effects-specific structure.
+
+## Blog featured image title
+
+Decided 30 November 2026 for every blog featured image: effects articles and every other blog header. The title is set directly on the image; the white torn-paper title, and any box or label behind the title, is retired. This section covers the title text and its typography only; the composition, logo and engraving rules elsewhere in this guide stay as they are. Every existing blog featured image with a paper title, in German, French and English, is to be rebuilt to this rule.
+
+1. **Content.** Approve the full localised title before composing the image. Identify one continuous phrase as the main line. Place any words before it on one supporting row above, and any words after it on one supporting row below. Omit either supporting row when there is no text for it. Keep the approved wording, casing and punctuation. For S01 DE, the rows are `Ist` / `CBD legal` / `in der Schweiz?`
+2. **Typeface and size.** On the 1800 × 1200 px master, set the main line in Poppins ExtraBold 800 at 267 px. Set both supporting rows in Poppins Regular 400 at 88 px. Keep each part on a single row. If the wording overruns the available space, revise the title split or shorten the wording for approval before reducing the type size.
+3. **Horizontal and vertical placement.** Measure from the top-left of the master and use the visible bounds of the letters, excluding the text box padding. All rows share the same visible left edge at x = 80 px. The top of the main line's visible letters is fixed at y = 635 px. Position the upper row by its bottom edge and the lower row by its top edge, using the gap below. Keep the main line at the same coordinates when either supporting row is omitted.
+4. **Row and letter spacing.** Leave 27 px of clear space between the bottom of the upper row's visible letters and the top of the main line. Leave the same 27 px between the bottom of the main line, including descenders, and the top of the lower row. Use Poppins' built-in kerning with 0 added tracking on all rows.
+5. **Colour.** Use the dark token of the article's vertical for all title rows. Use `dark-green` for CBD/CBG, `dark-blue` for Vape and `dark-pink` for Headshop. Use the corresponding approved dark token from the *Vertical colours* table (README) for other verticals. Keep the supporting rows solid.
+6. **Engraving treatment.** Set the title directly on the image. Follow the Zürich city cover for how the main lettering transitions into engraving, and Morges and Genève for the scale and visual presence of the type (*City imagery*, *Approved visual references*). Start the main line in solid dark ink on the left. Progressively reveal the engraving from the actual scene behind the title inside the letterforms toward the illustrated side. Match the scene's line direction, density and detail. Keep the contours and letter interiors readable. A meaningful foreground detail may cross the type where the full phrase remains legible at mobile card size. [Zürich reference](https://drive.google.com/file/d/1OHdYVsQ_S3atWNTsjOxM0uwaLsTlsIIu/view) · [Morges reference](https://drive.google.com/file/d/1QQzydzCQaERzmFoXU8jE4mcRecebLXwT/view)
+
+The effects examples in this guide still show the retired white paper title; use them for composition only.
+
+## Blog featured image logo
+
+Decided 30 November 2026 for every blog featured image: effects articles and every other blog header. The logo is an overlay added in post-production, at the bottom right, with no paper or backing. For blog featured images this rule supersedes the top-right logo geometry and logo paper in *Shared identity and brand assets*, and the README's *Logo* rules on the white logo over photography, the light colourways sitting on `dark-blue` only, and the 100 px minimum width.
+
+1. **Asset and application.** Apply the original full horizontal uWeed logo SVG in post-production, as the top layer after the artwork and title are finished. Preserve its proportions and keep the overlay at full opacity. Apply no shadow, outline, halo or backing.
+2. **Position and size.** On the 1800 × 1200 px master, the visible logo is 265 px wide, 48 px from the right edge and 42 px from the bottom edge. Measure from the visible artwork inside the SVG. Scale the width and insets proportionally for other sizes of the same composition.
+3. **Colour family.** Use the article's vertical, following the same palette mapping as the title. CBD/CBG uses green, Vape uses blue, and Headshop uses pink. For other verticals, use the family defined in *Vertical colours* (README).
+4. **Shade selection.** At the fixed placement, calculate the relative-luminance contrast for the dark, medium and light shades against the finished image pixels directly beneath the visible logo strokes. Rank shades by their 10th-percentile contrast, so a bright patch cannot hide weak contrast elsewhere in the logo. Apply the highest-scoring shade with an approved horizontal SVG. If the highest-scoring shade has no approved SVG, flag it for the logo kit and use the best-scoring approved shade in the meantime. This is the featured-image rule for choosing a light wordmark over photography.
+
+The logo kit (asset group *Logos*) has horizontal SVGs in the dark, medium and light shades of green, blue, pink, orange and brown, so every vertical has all three shades; the medium, orange and brown ones were added on 30 November 2026 and are shown on the `Logo` page.
+
+**Example:** `assets/Imagery examples/blog-featured-image-title-logo-spec.png` (group *Imagery examples*)
+
+*Title and logo placement on the 1800 × 1200 px master, with placeholders and ruling lines: the S01 DE title rows (`Ist` / `CBD legal` / `in der Schweiz?`) in `dark-green` at x = 80 and y = 635 with 27 px row gaps, and the logo's visible artwork, 265 × 75 px, 48 px from the right and 42 px from the bottom. The title shows no engraving treatment and the logo box stands for the SVG chosen by rule 4.*
 
 ## Effects examples and title treatment
 
 **Example:** `assets/Imagery examples/effects-schlaf.png` (group *Imagery examples*)
 
-*Schlaf: sleeping woman in a complete bedding photograph, a separate contrasting orange silk mask in its fabric setting, and one moon-and-cloud engraving. No landscape. Orange belongs to the real photo, not the paper palette.*
+*Schlaf: sleeping woman in a complete bedding photograph, a separate contrasting orange silk mask in its fabric setting, and one moon-and-cloud engraving. No landscape. Orange belongs to the real photo, not the paper palette. Its white paper title is retired (*Blog featured image title*).*
 
-Use white naturally torn paper with comfortable padding, a deliberate small angle where useful, and uppercase heavy Poppins ExtraBold-like navy title lettering. Blog titles are short article phrases or questions, usually one or two lines; approximately 2–5 words or 30 characters is guidance, not a hard limit. Do not embed blog category tags. Keep a consistent apparent type scale.
+The title follows *Blog featured image title* above. Blog titles are short article phrases or questions; approximately 2–5 words or 30 characters is guidance, not a hard limit. Do not embed blog category tags.
 
-Rounded corner title cutouts, connected title-row cutouts and coloured title labels are superseded for collage headers. Inline illustrations now also use tactile torn-paper titles under their lighter collage rules; the earlier rounded-title studies are historical references.
-
-For new compositions, shorten or rephrase an overlong title before shrinking type. Paper width may be planned to fit the chosen wording. For the current French and English copies, preserve the accepted German paper and artwork; adjust title wording, line breaks and fitting only.
+White torn-paper titles, rounded corner title cutouts, connected title-row cutouts and coloured title labels are superseded for collage headers. Inline illustrations now also use tactile torn-paper titles under their lighter collage rules; the earlier rounded-title studies are historical references.
 
 **Example:** `assets/Imagery examples/effects-schmerzen.png` (group *Imagery examples*)
 
-*Schmerzen: sofa scene, separate hot-water-bottle scene and a lumbar-spine engraving. This older accepted raster retains a separator shape; future compositions follow the later natural-contact rule above.*
+*Schmerzen: sofa scene, separate hot-water-bottle scene and a lumbar-spine engraving. This older accepted raster retains a separator shape; future compositions follow the later natural-contact rule above. Its white paper title is retired (*Blog featured image title*).*
 
 ## Effects article exceptions
 
@@ -494,7 +519,7 @@ Keep essential information in the article text as well as in the image. Supply a
 
 ### Exact language copies
 
-Use German as the selected visual master. French and English copies change only the article title on its existing white collage paper. Preserve photographs, people, objects, engraving, colours, seams, logo, canvas, crop and paper shape. Adjust wording and meaningful line breaks inside the same title area. Do not silently repair older imagery or translate labels inside engraving or photographed packaging during this task. This is the current header-copy rule. Inline explanatory graphics have a separate localisation scope: translate the briefed titles, labels and explanatory prose, then apply the relevant mobile and language reflow rules.
+Use German as the selected visual master. French and English copies change only the title rows, set to *Blog featured image title* with the approved localised wording and its own main-line split. Preserve photographs, people, objects, engraving, colours, seams, logo, canvas and crop. Do not silently repair older imagery or translate labels inside engraving or photographed packaging during this task. This is the current header-copy rule. Inline explanatory graphics have a separate localisation scope: translate the briefed titles, labels and explanatory prose, then apply the relevant mobile and language reflow rules.
 
 Use Swiss German spelling, French accents including capitals and British English. A title that is already identical, such as CBD & SPORT or CBD & PARKINSON, needs an identical copy rather than a needless visual edit. Record each language file against its German source.
 
@@ -540,11 +565,11 @@ Attach this section with the relevant approved visual example, the exact origina
 
 ### Effects composition prompt
 
-Create a premium uWeed effects collage in the supplied reference style. Use 6–7 physical pieces total: two complete contextual photographic crops, one coherent detailed antique engraving around 20%, one white title paper and two or three plain brand-colour papers including the small logo area. Only the main photo may show people; no human drawing when a photo has people. The secondary photo has a distinct context. The engraving adds a different, understandable concept and contains no text unless expressly authorised. Allow only a short natural photo join, no longer than half either adjoining side, without a continuous separator. No detached photo slivers. Use the supplied exact logo at the fixed top-right geometry and the exact title bottom-left. Apply only the named article exception, if any.
+Create a premium uWeed effects collage in the supplied reference style. Use 4–5 physical pieces total: two complete contextual photographic crops, one coherent detailed antique engraving around 20% and one or two plain brand-colour papers. Only the main photo may show people; no human drawing when a photo has people. The secondary photo has a distinct context. The engraving adds a different, understandable concept and contains no text unless expressly authorised. Allow only a short natural photo join, no longer than half either adjoining side, without a continuous separator. No detached photo slivers. Set the exact approved title directly on the image as *Blog featured image title* specifies. Leave the logo out: it is added in post-production (*Blog featured image logo*). Apply only the named article exception, if any.
 
 ### Title localisation prompt
 
-Use the supplied German image as the immutable visual master. Replace only the article-title lettering inside the existing white paper with the supplied French or English title. Preserve all pixels outside the title area, including photographs, engraving, text within photographs/engravings, colours, seams, logo, canvas and crop. Preserve the paper outline and angle. Fit natural line breaks and correct accents; do not redesign.
+Use the supplied German image as the immutable visual master. Replace only the title rows with the supplied French or English title, set as *Blog featured image title* specifies: main line and supporting rows, sizes, positions, spacing, colour and engraving treatment. Preserve all pixels outside the title area, including photographs, engraving, text within photographs/engravings, colours, seams, logo, canvas and crop. Use correct accents; do not redesign.
 
 ### Inline explanation prompt
 
@@ -553,10 +578,10 @@ Create one clear inline explanation in the current centred 3:2 light-collage sys
 ## Review checklist and boundaries
 
   - Meaning: the visual communicates the actual article question and does not require a separate explanation to justify unrelated imagery.
-  - Structure: the correct family rules and named exceptions are applied. Effects standard has 6–7 pieces, two photos, one engraving and one human-bearing photo at most.
+  - Structure: the correct family rules and named exceptions are applied. Effects standard has 4–5 pieces, two photos, one engraving and one human-bearing photo at most.
   - Subjects: photo contexts differ; engraving does not duplicate photographed objects; no stray photo fragments; no unrequested engraving text.
   - Finish: rich, dimensional copperplate drawing, credible photography, clear natural torn seams and readable hierarchy.
-  - Branding: original logo artwork, approved matching colourway, fixed top-right visible bounds, small integrated logo area and white bottom-left title where required.
+  - Branding: on blog featured images, the original logo SVG at the bottom-right position and in the shade chosen by *Blog featured image logo*; on campaign banners, the approved matching colourway, fixed top-right visible bounds and small integrated logo area. The title set to *Blog featured image title* where required.
   - Language: exact title, correct spelling and accents, meaningful line breaks, no text or imagery changes outside the authorised title area.
   - Delivery: correct native dimensions and honest master/review status; article-first filename; language folder; source mapping and accessible files.
   - Display: check the real header/card/mobile or email context. Keep titles and logos inside uncropped frames; preserve entire explanatory diagrams.
@@ -565,7 +590,7 @@ At the earlier visual scale check, short titles, logos and subjects remained cle
 
 ### Decisions still required
 
-Still open: the campaign email banner, to be settled from approved examples. Two versions disagree today: *Campaign email banners* above puts the title on white torn paper and the logo in the picture, while the `monthly-newsletter` skill keeps the banner free of text and sets the headline in Klaviyo. Follow neither as final until an example is approved; *Visual identity* section 4 then records the result. Link previews. Facebook, LinkedIn and Telegram show a shared uweed.ch page at 1.91:1 (1200 × 630 px) from its og:image, so a 3:2 blog picture loses 129 px at the top and the bottom and can lose part of the logo top-right or the title bottom-left. Decided on 26 November 2026 to leave it as it is for now (the platforms crop; cosmetic only) and not to change the artwork. When it is taken up, the preferred fix is for the site to make a 1200 × 630 copy of the featured image with the whole picture fitted and `white` bands at the sides, used only in the og:image tag, so the site and the pictures stay unchanged; the look of social posts (*Social formats*); review of the completed category image set; editable production-source workflow and any necessary blog rebuilds at 1800 × 1200; implementation of dedicated mobile inline artwork. The small top-right favicon, inline price typography and transparent category composition were approved on 21 October 2026; the torn-paper base was retired for category visuals on 12 November 2026. The current seven flower category assets are saved under New Style Collage Oct 26 / Categories: https://drive.google.com/drive/folders/1BLJnBVb9BVik22xmiTNpJGWSbs4H_psi. This set includes the main category, Indoor, Outdoor, Greenhouse, Small Buds, Trim, and combined Moonrocks & Ice Rocks. Earlier flower studies are historical references kept in the separate Archive – nicht veröffentlichen folder, with archive-v1- or archive-r2- filename prefixes. They are excluded from the current-image list and must not be published. Keep the main CBD Blüten subtitle/data block lower as requested; do not publish assets automatically.
+Still open: the campaign email banner, to be settled from approved examples. Two versions disagree today: *Campaign email banners* above puts the title on white torn paper and the logo in the picture, while the `monthly-newsletter` skill keeps the banner free of text and sets the headline in Klaviyo. Follow neither as final until an example is approved; *Visual identity* section 4 then records the result. Link previews. Facebook, LinkedIn and Telegram show a shared uweed.ch page at 1.91:1 (1200 × 630 px) from its og:image, so a 3:2 blog picture loses 129 px at the top and the bottom, which cuts off the bottom-right logo and can clip the lowest title row. Decided on 26 November 2026 to leave it as it is for now (the platforms crop; cosmetic only) and not to change the artwork. When it is taken up, the preferred fix is for the site to make a 1200 × 630 copy of the featured image with the whole picture fitted and `white` bands at the sides, used only in the og:image tag, so the site and the pictures stay unchanged; the look of social posts (*Social formats*); review of the completed category image set; editable production-source workflow and any necessary blog rebuilds at 1800 × 1200; implementation of dedicated mobile inline artwork. The small top-right favicon, inline price typography and transparent category composition were approved on 21 October 2026; the torn-paper base was retired for category visuals on 12 November 2026. The current seven flower category assets are saved under New Style Collage Oct 26 / Categories: https://drive.google.com/drive/folders/1BLJnBVb9BVik22xmiTNpJGWSbs4H_psi. This set includes the main category, Indoor, Outdoor, Greenhouse, Small Buds, Trim, and combined Moonrocks & Ice Rocks. Earlier flower studies are historical references kept in the separate Archive – nicht veröffentlichen folder, with archive-v1- or archive-r2- filename prefixes. They are excluded from the current-image list and must not be published. Keep the main CBD Blüten subtitle/data block lower as requested; do not publish assets automatically.
 
 ## Remaining blog imagery outside effects
 

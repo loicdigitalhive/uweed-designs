@@ -709,11 +709,19 @@
           "sha256": "d54763926915452f045a2d1bd9c25e08e4b9231a3225cc1b3ec7be9ec67f7a25",
           "size": 37917,
           "type": "image/png"
+        },
+        "blog-featured-image-title-logo-spec.png": {
+          "blob": "5453574b73342bf5666901275c759ae9",
+          "name": "blog-featured-image-title-logo-spec.png",
+          "sha256": "9caec56e2fc971257c8901e7baa12d5da69d292491f44ee659f74ef8fe83aa73",
+          "size": 310472,
+          "type": "image/png"
         }
       },
       "name": "Imagery examples",
       "order": [
         "effects-sport-s3-detail-reference.png",
+        "blog-featured-image-title-logo-spec.png",
         "effects-schlaf.png",
         "effects-schmerzen.png",
         "effects-nebenwirkungen-exception.png",
@@ -1026,6 +1034,69 @@
           "sha256": "463a8a0e21da0519ef62b81a108a11eb8f22915f99d6ff7b4dda9f80a915500b",
           "size": 35033,
           "type": "image/svg+xml"
+        },
+        "uweed_logo_horizontal_medium-green.svg": {
+          "blob": "02f494dee238abb55ce23671a61b366d",
+          "name": "uweed_logo_horizontal_medium-green.svg",
+          "sha256": "d2018b06ad45d7c9f9641c2e07476c17c4831db5491ad2cf90547198a20cc2e3",
+          "size": 1737,
+          "type": "image/svg+xml"
+        },
+        "uweed_logo_horizontal_medium-blue.svg": {
+          "blob": "b203c24de2de87b48dbef12be9d8d18f",
+          "name": "uweed_logo_horizontal_medium-blue.svg",
+          "sha256": "27bd08f9bf47b50e37264989fb2a355e0948e942258812cacb5548cf334326e6",
+          "size": 1737,
+          "type": "image/svg+xml"
+        },
+        "uweed_logo_horizontal_medium-pink.svg": {
+          "blob": "2a42cb7a8b8d953febd2b5c42883adf1",
+          "name": "uweed_logo_horizontal_medium-pink.svg",
+          "sha256": "c437a643ac38fadb934063604bc6233d6ff0ae48e75f5bd8fb64ef7dd6b622ec",
+          "size": 1737,
+          "type": "image/svg+xml"
+        },
+        "uweed_logo_horizontal_dark-orange.svg": {
+          "blob": "4f7c2abac02f6cc838a6257b0401a2eb",
+          "name": "uweed_logo_horizontal_dark-orange.svg",
+          "sha256": "9496c81ccab4fd37edc7254b2ad8c22c51dd9fc9e0f8fdcdbe4f0bad9d7bda98",
+          "size": 1737,
+          "type": "image/svg+xml"
+        },
+        "uweed_logo_horizontal_medium-orange.svg": {
+          "blob": "c899b2692dbb16bb4dffb0a34b530076",
+          "name": "uweed_logo_horizontal_medium-orange.svg",
+          "sha256": "c670e04f377a7fa42e2bff4b1c65f89334688427d7bde7a00bc0e66e56c7c208",
+          "size": 1737,
+          "type": "image/svg+xml"
+        },
+        "uweed_logo_horizontal_light-orange.svg": {
+          "blob": "81a236336e65ad57a6c5b7a788029e6e",
+          "name": "uweed_logo_horizontal_light-orange.svg",
+          "sha256": "5989dd1fd13b63e92ed05791401a0b887f17130cb2c15c935fc675c98292665f",
+          "size": 1737,
+          "type": "image/svg+xml"
+        },
+        "uweed_logo_horizontal_dark-brown.svg": {
+          "blob": "5b95a8de8cfff74ba2d38f965cb882d6",
+          "name": "uweed_logo_horizontal_dark-brown.svg",
+          "sha256": "56e22684e03461f0a5639a4d43fb0118b2a9fcb7dd87f64c36b942b25390c512",
+          "size": 1737,
+          "type": "image/svg+xml"
+        },
+        "uweed_logo_horizontal_medium-brown.svg": {
+          "blob": "7df5c4c16b52bb8d3428c3fdf87093b2",
+          "name": "uweed_logo_horizontal_medium-brown.svg",
+          "sha256": "00d78319e232014076cbdea1561d3890f6f79486576a244c90fe2683bd116635",
+          "size": 1737,
+          "type": "image/svg+xml"
+        },
+        "uweed_logo_horizontal_light-brown.svg": {
+          "blob": "ca3f8476e812831ce70f8eabae1ef5ca",
+          "name": "uweed_logo_horizontal_light-brown.svg",
+          "sha256": "a01b905b5901596ce6e2b2b3218c5a1f7ad4a4dfaca09abe3b2fb210a3709f62",
+          "size": 1737,
+          "type": "image/svg+xml"
         }
       },
       "name": "Logos",
@@ -1034,9 +1105,18 @@
         "uweed_logo_horizontal_white.svg",
         "uweed_logo_horizontal_dark-green.svg",
         "uweed_logo_horizontal_dark-pink.svg",
+        "uweed_logo_horizontal_medium-blue.svg",
         "uweed_logo_horizontal_light-blue.svg",
+        "uweed_logo_horizontal_medium-green.svg",
         "uweed_logo_horizontal_light-green.svg",
+        "uweed_logo_horizontal_medium-pink.svg",
         "uweed_logo_horizontal_light-pink.svg",
+        "uweed_logo_horizontal_dark-orange.svg",
+        "uweed_logo_horizontal_medium-orange.svg",
+        "uweed_logo_horizontal_light-orange.svg",
+        "uweed_logo_horizontal_dark-brown.svg",
+        "uweed_logo_horizontal_medium-brown.svg",
+        "uweed_logo_horizontal_light-brown.svg",
         "uweed_logo_horizontal_black.svg",
         "uweed_logo_horizontal-tagline_dark-blue.svg",
         "uweed_logo_horizontal-tagline_white.svg",
@@ -1094,9 +1174,9 @@
   ],
   "lastChange": {
     "by": "Loic",
-    "at": "2026-11-27T16:52:00Z",
-    "via": "Claude (claude.ai)",
-    "note": "27 Nov 2026: every section heading carries a section label above it (dark-pink capitals, the IconList/NewsletterBlock label style), left-aligned with the heading; the hero pre-title is medium-pink; a third uppercase exception for section labels; labels never contain the brand name; only the IconList cards band above the footer is centred."
+    "at": "2026-11-30T18:59:41Z",
+    "via": "Claude (Cowork)",
+    "note": "30 Nov 2026: dark, medium and light orange and brown horizontal logo SVGs copied into the Logos kit from the brand's Drive source folder (01 SVG — Approved), so every vertical has all three shades for the blog featured image logo rule; the Logo page gains a 'Blog featured image colourways' section with the nine new files; the Logo component stays limited to the eight interface colourways, on purpose; kit notes, README Logo and Imagery guide updated."
   },
   "layout": "files",
   "libraries": [
