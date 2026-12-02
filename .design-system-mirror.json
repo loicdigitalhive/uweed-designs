@@ -1,13 +1,13 @@
 {
   "source": "https://claude.ai/artifact/BvqAVXAFx2W5hexCz9ETxw",
-  "source_version": "1796065185-9523",
+  "source_version": "1796133223-ce22",
   "last_change": {
     "by": "Loic",
-    "at": "2026-11-30T18:59:41Z",
+    "at": "2026-12-01T13:53:39Z",
     "via": "Claude (Cowork)",
-    "note": "30 Nov 2026: dark, medium and light orange and brown horizontal logo SVGs copied into the Logos kit from the brand's Drive source folder (01 SVG — Approved), so every vertical has all three shades for the blog featured image logo rule; the Logo page gains a 'Blog featured image colourways' section with the nine new files; the Logo component stays limited to the eight interface colourways, on purpose; kit notes, README Logo and Imagery guide updated."
+    "note": "1 Dec 2026: the Blog featured image logo section now states the delivery format (one full-colour sRGB PNG at 1800 × 1200 px with title and logo flattened in; no JPG, WebP or AVIF; never enlarged or pre-compressed), restating Formats at a glance and Uploading the master. Earlier the same day: engraving inside the title only from engraving behind it; rows placed by baseline and cap height."
   },
-  "mirrored_at": "2026-12-01",
+  "mirrored_at": "2026-12-02",
   "files": 282,
   "assets": {
     "Icons": 54,

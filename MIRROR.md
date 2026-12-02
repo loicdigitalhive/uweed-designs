@@ -7,9 +7,9 @@ The design system there is the master. This copy exists so that other tools and 
 Never edit files here: a change made here is overwritten by the next copy. Change the design system,
 and the copy follows.
 
-Copied from version `1796065185-9523` on 2026-12-01. Last recorded change in the system: 2026-11-30T18:59:41Z (Loic). 30 Nov 2026: dark, medium and light orange and brown horizontal logo SVGs copied into the Logos kit from the brand's Drive source folder (01 SVG — Approved), so every vertical has all three shades for the blog featured image logo rule; the Logo page gains a 'Blog featured image colourways' section with the nine new files; the Logo component stays limited to the eight interface colourways, on purpose; kit notes, README Logo and Imagery guide updated.
+Copied from version `1796133223-ce22` on 2026-12-02. Last recorded change in the system: 2026-12-01T13:53:39Z (Loic). 1 Dec 2026: the Blog featured image logo section now states the delivery format (one full-colour sRGB PNG at 1800 × 1200 px with title and logo flattened in; no JPG, WebP or AVIF; never enlarged or pre-compressed), restating Formats at a glance and Uploading the master. Earlier the same day: engraving inside the title only from engraving behind it; rows placed by baseline and cap height.
 
-Version tag: [`ds-2026-12-01`](https://github.com/loicdigitalhive/uweed-designs/releases/tag/ds-2026-12-01). Every copy is tagged `ds-<date>`; [all versions](https://github.com/loicdigitalhive/uweed-designs/tags).
+Version tag: [`ds-2026-12-02`](https://github.com/loicdigitalhive/uweed-designs/releases/tag/ds-2026-12-02). Every copy is tagged `ds-<date>`; [all versions](https://github.com/loicdigitalhive/uweed-designs/tags).
 
 ## What is where
 
