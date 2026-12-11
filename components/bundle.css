@@ -624,10 +624,12 @@ h6{font-size:var(--fs-h6);font-weight:var(--fw-semibold);line-height:var(--lh-h6
 
 /* ---- 12 · Tooltip -------------------------------------------------- */
 .uw-tip{position:relative;display:inline-flex}
-.uw-tip__trigger{display:inline-grid;place-items:center;width:20px;height:20px;padding:0;border:var(--border-hairline) solid var(--medium-gray);border-radius:50%;background:transparent;color:var(--medium-gray);font-family:var(--ff-body);font-size:var(--fs-meta);font-weight:var(--fw-bold);line-height:1;cursor:pointer;transition:color var(--motion-fast) var(--motion-ease),border-color var(--motion-fast) var(--motion-ease)}
+.uw-tip__trigger{display:inline-grid;place-items:center;width:20px;height:20px;padding:0;border:var(--border-hairline) solid var(--medium-blue);border-radius:50%;background:var(--medium-blue);color:var(--white);font-family:var(--ff-body);font-size:var(--fs-meta);font-weight:var(--fw-bold);line-height:1;cursor:pointer;transition:color var(--motion-fast) var(--motion-ease),background-color var(--motion-fast) var(--motion-ease),border-color var(--motion-fast) var(--motion-ease)}
 /* 44px hit area without a 44px circle */
 .uw-tip__trigger::before{content:"";position:absolute;inset:-12px;border-radius:50%}
-@media (hover:hover) and (pointer:fine){.uw-tip__trigger:hover{color:var(--dark-blue);border-color:var(--dark-blue)}}
+/* The icon is a filled medium-blue disc with a white "i" (7.20:1), dark-blue on
+   hover. The grey outline it replaced was too easy to miss (10 Dec 2026). */
+@media (hover:hover) and (pointer:fine){.uw-tip__trigger:hover{background:var(--dark-blue);border-color:var(--dark-blue)}.uw-tip__trigger--text:hover{background:transparent;color:var(--dark-blue)}}
 .uw-tip__trigger:focus-visible{outline:var(--border-emphasis) solid var(--medium-blue);outline-offset:2px}
 .uw-tip__bubble{position:absolute;bottom:calc(100% + 10px);left:50%;transform:translateX(-50%) translateY(4px);z-index:var(--z-tooltip);width:max-content;max-width:min(280px,70vw);padding:var(--space-xs) var(--space-s);background:var(--dark-blue);color:var(--white);border-radius:var(--radius-inner);box-shadow:var(--shadow-lg);font-family:var(--ff-body);font-size:var(--fs-small);font-weight:var(--fw-regular);line-height:1.45;text-align:left;opacity:0;visibility:hidden;pointer-events:none;transition:opacity var(--motion-fast) var(--motion-ease),transform var(--motion-fast) var(--motion-ease),visibility var(--motion-fast)}
 .uw-tip__bubble::after{content:"";position:absolute;top:100%;left:50%;transform:translateX(-50%);border:6px solid transparent;border-top-color:var(--dark-blue)}
@@ -642,11 +644,11 @@ h6{font-size:var(--fs-h6);font-weight:var(--fw-semibold);line-height:var(--lh-h6
 .uw-tip--end .uw-tip__bubble::after{left:auto;right:14px;transform:none}
 .uw-tip--below .uw-tip__bubble{bottom:auto;top:calc(100% + 10px);transform:translateX(-50%) translateY(-4px)}
 .uw-tip--below .uw-tip__bubble::after{top:auto;bottom:100%;border-top-color:transparent;border-bottom-color:var(--dark-blue)}
-.on-dark .uw-tip__trigger{border-color:#FFFFFF80;color:var(--white)}
+.on-dark .uw-tip__trigger{border-color:#FFFFFF80;background:transparent;color:var(--white)}
 .on-dark .uw-tip__trigger:focus-visible{outline-color:var(--white)}
 .on-dark .uw-tip__bubble{background:var(--white);color:var(--dark-gray)}
 .on-dark .uw-tip__bubble::after{border-top-color:var(--white)}
-.uw-tip__trigger--text{width:auto;height:auto;border:0;border-radius:0;color:var(--dark-gray);font-size:inherit;font-weight:inherit;text-decoration:underline dotted;text-underline-offset:.2em}
+.uw-tip__trigger--text{width:auto;height:auto;border:0;border-radius:0;background:transparent;color:var(--dark-gray);font-size:inherit;font-weight:inherit;text-decoration:underline dotted;text-underline-offset:.2em}
 @media (prefers-reduced-motion:reduce){.uw-tip__bubble{transition:opacity 1ms,visibility 1ms;transform:translateX(-50%)}}
 
 /* ---- 22 · Content tabs --------------------------------------------- */

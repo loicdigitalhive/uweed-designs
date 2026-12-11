@@ -1172,12 +1172,7 @@
     "Imagery",
     "Imagery~20examples"
   ],
-  "lastChange": {
-    "by": "Loic",
-    "at": "2026-12-01T13:53:39Z",
-    "via": "Claude (Cowork)",
-    "note": "1 Dec 2026: the Blog featured image logo section now states the delivery format (one full-colour sRGB PNG at 1800 × 1200 px with title and logo flattened in; no JPG, WebP or AVIF; never enlarged or pre-compressed), restating Formats at a glance and Uploading the master. Earlier the same day: engraving inside the title only from engraving behind it; rows placed by baseline and cap height."
-  },
+  "lastChange": {"by": "Loic", "at": "2026-12-10T14:29:00Z", "via": "Claude Code", "note": "10 Dec 2026: the tooltip's info icon is now a filled medium-blue disc with a white \"i\" (7.20:1), dark-blue on hover; the grey outline was too easy to miss. Unchanged inside .on-dark (white outline) and for the text trigger. Changed: components/bundle.css, the Tooltip guidelines, the medium-blue usage note and the colour table in the README."},
   "layout": "files",
   "libraries": [
     {

@@ -115,7 +115,7 @@ Name icon-only controls, count badges and remove buttons in full sentences, and 
 
 | Family | Means | Carries |
 |---|---|---|
-| **Blue** (`dark-blue`, `medium-blue`, `light-blue`) | Brand, structure, navigation | Headings, links, focus rings, tab nav active, filter and sort controls, the footer, overlay surfaces, prices, the count badges on the cart and favourites icons |
+| **Blue** (`dark-blue`, `medium-blue`, `light-blue`) | Brand, structure, navigation | Headings, links, focus rings, tab nav active, filter and sort controls, the tooltip's info icon, the footer, overlay surfaces, prices, the count badges on the cart and favourites icons |
 | **Green** (`dark-green`, `medium-green`, `light-green`) | Commerce, the purchase path | Add to cart, checkout, in stock, the New badge, the brand line on a product tile |
 | **Pink** (`dark-pink`, `medium-pink`, `light-pink`) | uWeed speaking: labels and informing marks, never on a product or in the buying steps | Blog category labels, the section label above section headings, the hero pre-title, pink icon discs in informing blocks. Never a background |
 | **Orange** (`medium-orange`, `light-orange`) | Worth noticing: recognition and heads-up | Rating stars, Bestseller, loyalty, referral, the low-stock dot, the warning note. `dark-orange` is not an interface colour: see *Vertical colours* |

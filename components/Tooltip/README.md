@@ -9,3 +9,4 @@ Use `Tooltip` only for nuance the reader could do without.
 - Never a `<span>` trigger, never CSS `content` for the text, never `aria-label` (that replaces the control's name instead of supplementing it).
 - No links or buttons inside the bubble — it disappears when the pointer leaves. That is a popover.
 - 20px circle, 44px hit area via a `::before` inset.
+- The icon is a filled `medium-blue` disc with a white "i" (7.20:1), `dark-blue` on hover. The grey outline it replaced was too easy to miss (decided 10 December 2026). Inside `.on-dark` it stays a white outline, and the text trigger keeps its dotted underline.
